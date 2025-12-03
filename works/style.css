@@ -1,0 +1,19 @@
+h1{
+    text-align: center;
+}
+#hlo{
+    text-align: center;
+}
+#hii{
+    text-align: center;
+    text-decoration: underline;
+}
+button{
+    color: white;
+    background-color: orange;
+    display: block;
+    margin: 20px auto;
+    padding: 10px 30px;
+    border: none;
+    font-size: 28px;
+}
